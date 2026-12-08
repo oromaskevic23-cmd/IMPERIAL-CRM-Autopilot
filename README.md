@@ -82,3 +82,7 @@ Then visit http://localhost:8000. Local/Pages mode shows public GitHub data; the
 **Security:** Never put provider credentials, customer information, signed permits or unrestricted agent controls into public GitHub Pages. The public dashboard is a **read-only observability layer**.
 
 **Attribution:** Original IMPERIAL Core architecture and code contributions must preserve authorship records. No organizational incorporation, production service operation or legal exclusivity is implied by this repository.
+
+## Official IMPERIAL Core links
+
+[Official IMPERIAL Core website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/) · [Founder on GitHub](https://github.com/oromaskevic23-cmd) · [IMPERIAL Core on Hugging Face](https://huggingface.co/IMPERIAL-Core)
